@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+matplotlib
+scikit-learn
+vaderSentiment
+wordcloud
+feedparser
+nltk
+torch
+datasets
+shap
+lime
